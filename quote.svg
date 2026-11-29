@@ -58,8 +58,8 @@
 
   <!-- Quote Content -->
   <g transform="translate(10, 0)">
-    <text x="56" y="48" class="quote-body">Users are not traffic, metrics, sessions, or conversion</text>
-    <text x="56" y="76" class="quote-body">rates. They are people who happened to meet your software.</text>
+    <text x="56" y="48" class="quote-body">A screen can display information. It cannot create meaning</text>
+    <text x="56" y="76" class="quote-body">by itself. That part is still ours.</text>
   </g>
 
   <!-- Footer Tag -->
