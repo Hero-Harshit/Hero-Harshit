@@ -58,8 +58,8 @@
 
   <!-- Quote Content -->
   <g transform="translate(10, 0)">
-    <text x="56" y="48" class="quote-body">The best interfaces do not ask us to learn the machine.</text>
-    <text x="56" y="76" class="quote-body">They learn enough about us to feel natural.</text>
+    <text x="56" y="48" class="quote-body">I want the things I build to feel less like machines</text>
+    <text x="56" y="76" class="quote-body">people operate and more like spaces people can inhabit.</text>
   </g>
 
   <!-- Footer Tag -->
