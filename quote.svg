@@ -58,8 +58,8 @@
 
   <!-- Quote Content -->
   <g transform="translate(10, 0)">
-    <text x="56" y="48" class="quote-body">I want the things I build to feel less like machines</text>
-    <text x="56" y="76" class="quote-body">people operate and more like spaces people can inhabit.</text>
+    <text x="56" y="48" class="quote-body">There is a difference between making something work and</text>
+    <text x="56" y="76" class="quote-body">making someone feel understood by it.</text>
   </g>
 
   <!-- Footer Tag -->
