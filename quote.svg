@@ -58,8 +58,8 @@
 
   <!-- Quote Content -->
   <g transform="translate(10, 0)">
-    <text x="56" y="48" class="quote-body">Technology is powerful enough to automate decisions. That</text>
-    <text x="56" y="76" class="quote-body">makes human judgment more valuable, not less.</text>
+    <text x="56" y="48" class="quote-body">The machine gives us precision. The human gives that</text>
+    <text x="56" y="76" class="quote-body">precision a reason.</text>
   </g>
 
   <!-- Footer Tag -->
