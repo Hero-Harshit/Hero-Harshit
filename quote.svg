@@ -58,8 +58,8 @@
 
   <!-- Quote Content -->
   <g transform="translate(10, 0)">
-    <text x="56" y="48" class="quote-body">The machine gives us precision. The human gives that</text>
-    <text x="56" y="76" class="quote-body">precision a reason.</text>
+    <text x="56" y="48" class="quote-body">Logic can tell us what is possible. Empathy helps us</text>
+    <text x="56" y="76" class="quote-body">decide what should be possible.</text>
   </g>
 
   <!-- Footer Tag -->
