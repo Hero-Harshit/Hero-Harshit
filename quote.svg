@@ -58,9 +58,9 @@
 
   <!-- Quote Content -->
   <g transform="translate(10, 0)">
-    <text x="56" y="44" class="quote-body">An efficient system can still be indifferent. A useful</text>
-    <text x="56" y="72" class="quote-body">system should remember that the person using it has a life</text>
-    <text x="56" y="100" class="quote-body">outside the screen.</text>
+    <text x="56" y="44" class="quote-body">The more intelligent our machines become, the more</text>
+    <text x="56" y="72" class="quote-body">carefully we should protect the parts of ourselves that</text>
+    <text x="56" y="100" class="quote-body">cannot be reduced to computation.</text>
   </g>
 
   <!-- Footer Tag -->
