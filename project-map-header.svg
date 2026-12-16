@@ -1,0 +1,11 @@
+<svg width="800" height="84" viewBox="0 0 800 84" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .eyebrow { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Ubuntu, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1.8px; fill: #3fb950; }
+    .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Ubuntu, sans-serif; font-size: 22px; font-weight: 700; fill: #f0f6fc; }
+    .subtitle { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Ubuntu, sans-serif; font-size: 13px; font-weight: 400; fill: #8b949e; }
+  </style>
+  <path d="M 0.5 12 Q 0.5 0.5 12 0.5 L 788 0.5 Q 799.5 0.5 799.5 12 L 799.5 84 L 0.5 84 Z" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+  <text x="28" y="30" class="eyebrow">PROJECT MAP</text>
+  <text x="28" y="55" class="title">Everything I build, and how it connects</text>
+  <text x="28" y="74" class="subtitle">Lines join projects that share a language or topics. Click any node to open its repository.</text>
+</svg>

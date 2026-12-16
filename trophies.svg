@@ -1,102 +1,47 @@
-<svg width="820" height="135" viewBox="0 0 820 135" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="gold-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFE066" />
-      <stop offset="50%" stop-color="#F59E0B" />
-      <stop offset="100%" stop-color="#D97706" />
-    </linearGradient>
-
-    <linearGradient id="diamond-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#A5F3FC" />
-      <stop offset="50%" stop-color="#38BDF8" />
-      <stop offset="100%" stop-color="#0284C7" />
-    </linearGradient>
-
-    <linearGradient id="purple-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#E879F9" />
-      <stop offset="50%" stop-color="#C084FC" />
-      <stop offset="100%" stop-color="#7C3AED" />
-    </linearGradient>
-
-    <linearGradient id="ruby-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FDA4AF" />
-      <stop offset="50%" stop-color="#F43F5E" />
-      <stop offset="100%" stop-color="#BE123C" />
-    </linearGradient>
-
-    <linearGradient id="emerald-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#6EE7B7" />
-      <stop offset="50%" stop-color="#10B981" />
-      <stop offset="100%" stop-color="#047857" />
-    </linearGradient>
-
-    <style>
-      .trophy-title { font-family: 'Segoe UI', Ubuntu, sans-serif; font-weight: 700; font-size: 13px; fill: #F3F4F6; text-anchor: middle; }
-      .trophy-rank { font-family: 'Segoe UI', Ubuntu, sans-serif; font-weight: 800; font-size: 11px; fill: #FFE066; text-anchor: middle; letter-spacing: 0.5px; }
-      .trophy-desc { font-family: 'Segoe UI', Ubuntu, sans-serif; font-weight: 500; font-size: 11px; fill: #9CA3AF; text-anchor: middle; }
-    </style>
-  </defs>
-
-  <!-- Trophy Card 1: Commits Titan (Diamond S) -->
-  <g transform="translate(10, 5)">
-    <rect width="150" height="125" rx="8" fill="#151515" stroke="#30363d" stroke-width="1.2" />
-    <!-- Trophy Icon -->
-    <g transform="translate(75, 38)">
-      <circle cx="0" cy="0" r="22" fill="#38bdf8" fill-opacity="0.12" stroke="url(#diamond-grad)" stroke-width="1.5" />
-      <path d="M-8 -10h16v6a8 8 0 01-16 0v-6zm-3 2h3v4a5 5 0 01-3-4zm19 0h3a5 5 0 01-3 4v-4zm-8 15v5m-5 0h10" stroke="url(#diamond-grad)" stroke-width="2" stroke-linecap="round" fill="none" />
-    </g>
-    <text x="75" y="76" class="trophy-title">Commits Titan</text>
-    <text x="75" y="93" class="trophy-rank" fill="#38BDF8">RANK S</text>
-    <text x="75" y="110" class="trophy-desc">1,677+ Commits</text>
-  </g>
-
-  <!-- Trophy Card 2: Streak Legend (Gold AAA) -->
-  <g transform="translate(172, 5)">
-    <rect width="150" height="125" rx="8" fill="#151515" stroke="#30363d" stroke-width="1.2" />
-    <g transform="translate(75, 38)">
-      <circle cx="0" cy="0" r="22" fill="#F59E0B" fill-opacity="0.12" stroke="url(#gold-grad)" stroke-width="1.5" />
-      <path d="M0 -12c3 5 8 9 8 15a8 8 0 01-16 0c0-6 5-10 8-15zm-2 15a3 3 0 004 0c0-3-2-5-4-5-2 0-2 2 0 5z" fill="url(#gold-grad)" />
-    </g>
-    <text x="75" y="76" class="trophy-title">Streak Master</text>
-    <text x="75" y="93" class="trophy-rank" fill="#F59E0B">RANK AAA</text>
-    <text x="75" y="110" class="trophy-desc">377 Days Streak</text>
-  </g>
-
-  <!-- Trophy Card 3: Repo Creator (Purple A) -->
-  <g transform="translate(334, 5)">
-    <rect width="150" height="125" rx="8" fill="#151515" stroke="#30363d" stroke-width="1.2" />
-    <g transform="translate(75, 38)">
-      <circle cx="0" cy="0" r="22" fill="#A855F7" fill-opacity="0.12" stroke="url(#purple-grad)" stroke-width="1.5" />
-      <path d="M-9 -9h6l2 3h10v14h-18z" stroke="url(#purple-grad)" stroke-width="2" fill="none" stroke-linejoin="round" />
-    </g>
-    <text x="75" y="76" class="trophy-title">Repo Creator</text>
-    <text x="75" y="93" class="trophy-rank" fill="#C084FC">RANK A</text>
-    <text x="75" y="110" class="trophy-desc">20 Repositories</text>
-  </g>
-
-  <!-- Trophy Card 4: Open Source Dev (Emerald A) -->
-  <g transform="translate(496, 5)">
-    <rect width="150" height="125" rx="8" fill="#151515" stroke="#30363d" stroke-width="1.2" />
-    <g transform="translate(75, 38)">
-      <circle cx="0" cy="0" r="22" fill="#10B981" fill-opacity="0.12" stroke="url(#emerald-grad)" stroke-width="1.5" />
-      <path d="M0 -10l8 4v8l-8 5-8-5v-8z" stroke="url(#emerald-grad)" stroke-width="2" fill="none" />
-      <circle cx="0" cy="-1" r="3" fill="url(#emerald-grad)" />
-    </g>
-    <text x="75" y="76" class="trophy-title">Continuous Dev</text>
-    <text x="75" y="93" class="trophy-rank" fill="#10B981">RANK A</text>
-    <text x="75" y="110" class="trophy-desc">Active Daily</text>
-  </g>
-
-  <!-- Trophy Card 5: Polyglot Coder (Ruby A+) -->
-  <g transform="translate(658, 5)">
-    <rect width="150" height="125" rx="8" fill="#151515" stroke="#30363d" stroke-width="1.2" />
-    <g transform="translate(75, 38)">
-      <circle cx="0" cy="0" r="22" fill="#F43F5E" fill-opacity="0.12" stroke="url(#ruby-grad)" stroke-width="1.5" />
-      <path d="M-6 -8l6-4 6 4v8l-6 4-6-4z" stroke="url(#ruby-grad)" stroke-width="2" fill="none" />
-      <path d="M-3 -2l3 3 5-5" stroke="url(#ruby-grad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
-    </g>
-    <text x="75" y="76" class="trophy-title">Multi-Stack</text>
-    <text x="75" y="93" class="trophy-rank" fill="#F43F5E">RANK A+</text>
-    <text x="75" y="110" class="trophy-desc">5+ Languages</text>
-  </g>
+<svg width="820" height="148" viewBox="0 0 820 148" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .t-title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Ubuntu, sans-serif; font-size: 13px; font-weight: 700; fill: #f0f6fc; }
+    .t-rank { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Ubuntu, sans-serif; font-size: 11.5px; font-weight: 800; fill: #f5b942; letter-spacing: 0.4px; }
+    .t-sub { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Ubuntu, sans-serif; font-size: 11px; font-weight: 500; fill: #8b949e; }
+  </style>
+    <g>
+  <rect x="0.6" y="0.6" width="152.8" height="146.8" rx="10" fill="#0d1117" stroke="#d4af37" stroke-opacity="0.7" stroke-width="1.2"/>
+  <circle cx="77.0" cy="44" r="24" fill="#38bdf8" fill-opacity="0.10" stroke="#38bdf8" stroke-width="1.8"/>
+  <g transform="translate(77.0, 44)"><path d="M-7,-8 L7,-8 L7,-2 C7,2.2 3.8,5 0,5 C-3.8,5 -7,2.2 -7,-2 Z" fill="none" stroke="#38bdf8" stroke-width="1.8"/><path d="M-7,-6 L-10,-6 L-10,-2.5 C-10,-0.5 -8.5,0.5 -7,0.5 M7,-6 L10,-6 L10,-2.5 C10,-0.5 8.5,0.5 7,0.5" fill="none" stroke="#38bdf8" stroke-width="1.6"/><line x1="0" y1="5" x2="0" y2="9" stroke="#38bdf8" stroke-width="1.8"/><line x1="-5" y1="9" x2="5" y2="9" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round"/></g>
+  <text x="77.0" y="89" text-anchor="middle" class="t-title">Commits Titan</text>
+  <text x="77.0" y="109" text-anchor="middle" class="t-rank">RANK S</text>
+  <text x="77.0" y="128" text-anchor="middle" class="t-sub">1,908 Contributions</text>
+</g>
+  <g>
+  <rect x="167.1" y="0.6" width="152.8" height="146.8" rx="10" fill="#0d1117" stroke="#d4af37" stroke-opacity="0.7" stroke-width="1.2"/>
+  <circle cx="243.5" cy="44" r="24" fill="#f59e0b" fill-opacity="0.10" stroke="#f59e0b" stroke-width="1.8"/>
+  <g transform="translate(243.5, 44)"><path d="M0,-10 C4,-5 7,-1 7,3.5 C7,7.4 3.9,10 0,10 C-3.9,10 -7,7.4 -7,3.5 C-7,-1 -4,-5 0,-10 Z" fill="#f59e0b"/><circle cx="-1.5" cy="4.2" r="2.2" fill="#0d1117"/></g>
+  <text x="243.5" y="89" text-anchor="middle" class="t-title">Streak Master</text>
+  <text x="243.5" y="109" text-anchor="middle" class="t-rank">RANK AAA</text>
+  <text x="243.5" y="128" text-anchor="middle" class="t-sub">118 Days Streak</text>
+</g>
+  <g>
+  <rect x="333.6" y="0.6" width="152.8" height="146.8" rx="10" fill="#0d1117" stroke="#d4af37" stroke-opacity="0.7" stroke-width="1.2"/>
+  <circle cx="410.0" cy="44" r="24" fill="#a855f7" fill-opacity="0.10" stroke="#a855f7" stroke-width="1.8"/>
+  <g transform="translate(410.0, 44)"><path d="M-9,-7 L-2,-7 L0,-4.5 L9,-4.5 L9,7 L-9,7 Z" fill="none" stroke="#a855f7" stroke-width="1.8" stroke-linejoin="round"/></g>
+  <text x="410.0" y="89" text-anchor="middle" class="t-title">Repo Creator</text>
+  <text x="410.0" y="109" text-anchor="middle" class="t-rank">RANK A</text>
+  <text x="410.0" y="128" text-anchor="middle" class="t-sub">36 Repositories</text>
+</g>
+  <g>
+  <rect x="500.1" y="0.6" width="152.8" height="146.8" rx="10" fill="#0d1117" stroke="#d4af37" stroke-opacity="0.7" stroke-width="1.2"/>
+  <circle cx="576.5" cy="44" r="24" fill="#10b981" fill-opacity="0.10" stroke="#10b981" stroke-width="1.8"/>
+  <g transform="translate(576.5, 44)"><polygon points="0,-9 8,-4.5 8,4.5 0,9 -8,4.5 -8,-4.5" fill="none" stroke="#10b981" stroke-width="1.8" stroke-linejoin="round"/><circle cx="0" cy="0" r="3" fill="#10b981"/></g>
+  <text x="576.5" y="89" text-anchor="middle" class="t-title">Continuous Dev</text>
+  <text x="576.5" y="109" text-anchor="middle" class="t-rank">RANK A</text>
+  <text x="576.5" y="128" text-anchor="middle" class="t-sub">417 Active Days</text>
+</g>
+  <g>
+  <rect x="666.6" y="0.6" width="152.8" height="146.8" rx="10" fill="#0d1117" stroke="#d4af37" stroke-opacity="0.7" stroke-width="1.2"/>
+  <circle cx="743.0" cy="44" r="24" fill="#f43f5e" fill-opacity="0.10" stroke="#f43f5e" stroke-width="1.8"/>
+  <g transform="translate(743.0, 44)"><polygon points="0,-9 7.5,-4.5 7.5,2.5 0,7 -7.5,2.5 -7.5,-4.5" fill="none" stroke="#f43f5e" stroke-width="1.7" stroke-linejoin="round"/><polyline points="-4.5,-1.5 0,2 4.5,-1.5" fill="none" stroke="#f43f5e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="743.0" y="89" text-anchor="middle" class="t-title">Multi-Stack</text>
+  <text x="743.0" y="109" text-anchor="middle" class="t-rank">RANK A+</text>
+  <text x="743.0" y="128" text-anchor="middle" class="t-sub">6+ Languages</text>
+</g>
 </svg>

@@ -1,0 +1,8 @@
+<svg width="106" height="38" viewBox="0 0 106 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .lbl { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Ubuntu, sans-serif; font-size: 11.5px; font-weight: 700; letter-spacing: 1.2px; fill: #f0f6fc; }
+  </style>
+  <rect x="0.6" y="0.6" width="104.8" height="36.8" rx="8" fill="#0d1117" stroke="#d4af37" stroke-opacity="0.7" stroke-width="1.2"/>
+  <g transform="translate(22, 19) scale(0.75)"><rect x="-10" y="-7.5" width="20" height="15" rx="2.5" fill="none" stroke="#EA4335" stroke-width="2.1"/><polyline points="-9.5,-6.5 0,1.5 9.5,-6.5" fill="none" stroke="#EA4335" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="40" y="23" class="lbl">EMAIL</text>
+</svg>

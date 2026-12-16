@@ -46,7 +46,7 @@ jobs:
           if git diff --staged --quiet; then
             echo "No changes detected today. Skipping commit."
           else
-            git commit -m "Daily quote updated"
+            git commit -m "Daily profile, map & stats sync"
             git push
-            echo "Daily thought and stats successfully updated and pushed."
+            echo "Daily profile, map and stats successfully updated and pushed."
           fi

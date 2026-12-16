@@ -1,0 +1,8 @@
+<svg width="136" height="38" viewBox="0 0 136 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .lbl { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Ubuntu, sans-serif; font-size: 11.5px; font-weight: 700; letter-spacing: 1.2px; fill: #f0f6fc; }
+  </style>
+  <rect x="0.6" y="0.6" width="134.8" height="36.8" rx="8" fill="#0d1117" stroke="#d4af37" stroke-opacity="0.7" stroke-width="1.2"/>
+  <g transform="translate(22, 19) scale(0.75)" fill="none" stroke="#f0f6fc" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M-6,1 C-8.5,1 -9.5,-1.5 -8,-3.5 C-6.5,-5.2 -4,-4.5 -3.5,-6.5 C-2.5,-9 2.5,-9 3.5,-6.5 C4,-4.5 6.5,-5.2 8,-3.5 C9.5,-1.5 8.5,1 6,1 L6,7 L-6,7 Z"/><line x1="-6" y1="4" x2="6" y2="4"/></g>
+  <text x="40" y="23" class="lbl">CODECHEF</text>
+</svg>
